@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
   <style>
     :root {
-      --bg: #f3f7fc;
-      --fg: #0d2552;
-      --sig: #00a65a;
-      --sec: #8ba1be;
-      --bd: #d4dfee;
+      --bg: #f8f1f5;
+      --fg: #191116;
+      --sig: #d94393;
+      --sec: #ada0a8;
+      --bd: #e2d4dc;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #081221;
-        --fg: #eef4ff;
-        --sig: #c8ff2e;
-        --sec: #334b6e;
-        --bd: #1e3252;
+        --bg: #0e080c;
+        --fg: #f0e9ed;
+        --sig: #f969b1;
+        --sec: #544950;
+        --bd: #2f232b;
       }
     }
   </style>
   <rect width="64" height="64" rx="15" fill="var(--bg)"/>
   <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="var(--bd)" stroke-width="1.5"/>
   <g transform="translate(32 32) scale(0.88) translate(-32 -32)">
-  <path d="M 51.35 28.77 A 23.00 12.20 -32.0 1 1 36.85 16.77" fill="none" stroke="var(--fg)" stroke-width="5.6" stroke-linecap="round"/>
-  <circle cx="31.0" cy="33.0" r="7.8" fill="var(--fg)"/>
-  <circle cx="49.5" cy="19.2" r="6.4" fill="var(--sig)"/>
+  <path d="M 48.72 47.06 A 22.50 22.50 0 1 1 24.30 10.86" fill="none" stroke="var(--fg)" stroke-width="5.2" stroke-linecap="butt"/>
+  <path d="M 21.74 22.77 A 13.80 13.80 0 1 1 36.72 44.97" fill="none" stroke="var(--fg)" stroke-width="5.2" stroke-linecap="butt"/>
+  <circle cx="32" cy="32" r="5.6" fill="var(--sig)"/>
   </g>
 </svg>
